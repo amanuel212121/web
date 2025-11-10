@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register page</title>
+    <style>
+        ul{
+            list-style-type: none;
+            background: #333;
+            padding: 10px;
+            margin-top: 0;
+        }
+        li{
+            display: inline;
+            padding: 10px 15px;
+        }
+        li a{
+            padding: 10px;
+            text-decoration: none;
+            color: #fff;
+           
+
+        }
+        li a:hover{
+            background: #000;
+             border-bottom: 3px solid #d37904;
+             color: #d37904;
+
+        }
+        li a.active{
+            
+             border-bottom: 3px solid #04bbd3;
+             color: #04bbd3;
+
+        }
+        footer{
+            background: #04bbd3;
+            padding: 7px;
+            text-align: center;
+            position: absolute;
+            width: stretch;
+            max-width: 95%;
+            bottom: 0;
+            
+        }
+        .sub{
+            margin-top: 3px;
+            background: #d37904;
+            border: 1px solid #d37904;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 0 25px 0 #d37904;
+        }
+        .sub:hover{
+            background: #04bbd3;
+            box-shadow: 0 0 25px 0 #04bbd3;
+            border: 1px solid #04bbd3;
+        }
+        .aa{
+            background: red;
+            border: 1px solid red;
+            box-shadow: 0 0 25px 0 red;
+        }
+        form{
+           text-align: center;
+           /* border-radius: 5px 60px 5px 60px; */
+           padding: 15px;
+           width: 30%;
+           margin: 5px auto 10px;
+           /* border: 2px solid #00ffdd; */
+           height: 300px;
+          
+        }
+        form input {
+            border: 1px solid #000;
+            background: transparent;
+        }
+        input:focus{
+            
+            border: none;
+
+        }
+          .drop-content , .btn-cont{
+            display: none;
+        }
+        .drop-btn{
+            background: transparent;
+            color: #fff;
+            border: none
+        }
+
+        .drop {
+            display: inline-block;
+           
+        }
+        .drop-btn:hover{
+             border-bottom: 3px solid #d37904;
+             color: #d37904;
+            
+        }
+        .dropd{
+            display: none;
+        }
+        .drop-content a , .btn-cont a{
+            display: block;
+            color: #fff;
+           
+        }
+        .drop-content:hover{
+            background: #00ffdd;
+        }
+        .drop:hover .drop-content{
+            display: block;
+            width: 140px;
+            position: fixed;
+            
+        }
+        .img{
+            width: 100%;
+            height: 100px;
+            background-image: url("img.jfif");
+            text-align: center;
+            color: #000;
+            text-shadow: 2px 2px #00ffdd;
+            padding: 30px;
+            margin-bottom: 0;
+        }
+        @media (max-width:992px){
+            
+            .heads{
+                display: none;
+            }
+            .dropd{
+                display: inline-block;
+                
+            }
+            form{
+                width: 80%;
+            }
+            .dropd:hover .btn-cont{
+                display: block;
+                position: fixed;
+                background: #7a5f3b;
+                text-decoration: none;
+            }
+            ul{
+                background: transparent;
+            }
+             .drop:hover .drop-content{
+            display: block;
+            margin: 0;
+            padding: auto;
+            position: fixed;
+            background: #0bca44;
+            
+        }
+            .drop-btn{
+                width: 20px;
+            }
+            .btn-cont a{
+                text-decoration: none;
+                padding: 10px;
+            }
+            .drop-content:hover, .btn-cont:hover{
+                color: #00ffdd;
+                border-bottom: 2px solid #00ffdd;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="img">
+        <h1>Woldia Universities Register Form</h1>
+    </div>
+    <ul>
+        <span class="heads">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="student.html">Student</a></li>
+        <li>
+            <span class="drop">
+                <button class="drop-btn">Herarchy</button>
+                <span class="drop-content">
+             
+                       <a href="regdept.html">Register Department</a>
+                      <a href="vewdep.html">View Department</a>
+                      <a href="regcol.html">Register Collage</a>
+                      <a href="viewcol.html">View Collage</a>
+                </span>
+            </span>
+        </li>
+      <span class="regis" style="float: right;">
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" >Register</a></li>
+    </span>
+ </span>
+    
+    <div class="dropd" style="float: left;">
+       <img src="settings.png" alt="" class="drop-btn">
+        <div class="btn-cont">
+            <a href="home.html">Home</a>
+         <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="student.html">Student</a>
+        
+            <span class="drop">
+                <button class="drop-btn">Herarchy</button>
+                <span class="drop-content">
+             
+                       <a href="regdept.html">Register Department</a>
+                      <a href="vewdep.html">View Department</a>
+                      <a href="regcol.html">Register Collage</a>
+                      <a href="viewcol.html">View Collage</a>
+                </span>
+            </span>
+       
+      
+       <a href="login.html">Login</a>
+       <a href="register.html" >Register</a>       
+    </div>
+    </ul>
+     
+
+    
+    <form action="" method="post">
+        <h2 >Create Account</h2>
+        <label for="name">Name</label><br>
+        <input id="name" type="text" placeholder="enter your name"><br>
+        <label for="email">Email</label><br>
+        <input id="email" type="email" placeholder="enter your email"><br>
+        <label for="pass">Password</label><br>
+        <input id="pass" type="password" placeholder="enter your password"><br>
+        <label for="gen">Gender</label><br>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender">
+         <label for="female">female</label>
+        <input type="radio" id="female" name="gender"><br>
+        <label for="city">City</label>
+        <select name="city" id="city">
+            <option value="city1">Gondar</option>
+            <option value="city2">Hawasa</option>
+            <option value="city3">Bahir dar</option>
+            <option value="city4">Dessie</option>
+            <option value="city5">Adiss abeba</option>
+            <option value="city6">Woldia</option>
+        </select><br>
+
+        <p>I've An Account <a href="login.html">login</a></p>
+
+        <input class="sub" type="submit">
+        <input class="sub aa" type="reset">
+
+
+    </form>
+
+    <footer>
+        <p><span>&#169;</span> copy right Reserved, Woldia University</p>
+    </footer>
+    
+</body>
+</html>

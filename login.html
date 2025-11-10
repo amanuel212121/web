@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <style>
+        ul{
+            list-style-type: none;
+            background: #333;
+            padding: 10px;
+        }
+        li{
+            display: inline;
+            padding: 10px 15px;
+        }
+        li a{
+            padding: 10px;
+            text-decoration: none;
+            color: #fff;
+           
+
+        }
+        li a:hover{
+            background: #000;
+             border-bottom: 3px solid #d37904;
+             color: #d37904;
+
+        }
+        li a.active{
+            
+             border-bottom: 3px solid #04bbd3;
+             color: #04bbd3;
+
+        }
+             footer{
+            background: #04bbd3;
+            padding: 7px;
+            text-align: center;
+            position: absolute;
+            width: stretch;
+            max-width: 95%;
+            bottom: 0;
+        }
+           .sub{
+            margin: 12px auto 20px;
+            background: #d37904;
+            border: 1px solid #d37904;
+            border-radius: 2px 12px 2px 12px;
+            text-align: center;
+            box-shadow: 0 0 25px 0 #d37904;
+        }
+        .sub:hover{
+            background: #04bbd3;
+            box-shadow: 0 0 25px 0 #04bbd3;
+            border: 1px solid #04bbd3;
+        }
+        .aa{
+            background: red;
+             border: 1px solid red;
+             box-shadow: 0 0 25px 0 red;
+        }
+        form{
+            width: 40%;
+            margin: 10px auto;
+            border: 2px solid#000;
+            text-align: center;
+            border-radius: 5px 60px 5px 60px;
+            background-image: url("img.jfif");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+          .drop-content{
+            display: none;
+        }
+        .drop-btn{
+            background: transparent;
+            color: #fff;
+            border: none
+        }
+        .drop{
+            display: inline-block;
+           
+        }
+        .drop-btn:hover{
+             border-bottom: 3px solid #d37904;
+             color: #d37904;
+            
+        }
+        .drop-content a{
+            display: block;
+           
+        }
+        .drop-content:hover{
+            background: #00ffdd;
+        }
+        .drop:hover .drop-content{
+            display: block;
+            width: 140px;
+            position: fixed;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="student.html">Student</a></li>
+        <li>
+            <span class="drop">
+                <button class="drop-btn">Herarchy</button>
+                <span class="drop-content">
+                     <a href="regdept.html">Register Department</a>
+                      <a href="vewdep.html">View Department</a>
+                      <a href="regcol.html">Register Collage</a>
+                      <a href="viewcol.html">View Collage</a>
+                </span>
+            </span>
+        </li>
+      <span class="regis" style="float: right;">
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" >Register</a></li>
+    </span>
+    </ul>
+
+     
+    <form action="" method="post">
+        <h2>Login Form</h2>
+        
+        <label for="email">Email</label><br>
+        <input id="email" type="email" placeholder="enter your email"><br>
+        <label for="pass">Password</label><br>
+        <input id="pass" type="password" placeholder="enter your password"><br>
+    
+
+        <p style="color: #fff;">I don't have An Account <a href="register.html">register</a></p>
+
+        <input class="sub" type="submit">
+        <input class="sub aa" type="reset">
+
+
+    </form>
+    
+    <footer>
+        <p><span>&#169;</span> copy right Reserved, Woldia University</p>
+    </footer>
+</body>
+</html>

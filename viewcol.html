@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student page</title>
+    <style>
+        *{
+            box-sizing: border-box
+        }
+        ul{
+            list-style-type: none;
+            background: #333;
+            padding: 10px;
+            height: 40px;
+        }
+        li{
+            display: inline;
+            padding: 10px 15px;
+        }
+        li a{
+            padding: 10px;
+            text-decoration: none;
+            color: #fff;
+           
+
+        }
+        li a:hover{
+            background: #000;
+             border-bottom: 3px solid #d37904;
+             color: #d37904;
+
+        }
+        li a.active{
+            
+             border-bottom: 3px solid #04bbd3;
+             color: #04bbd3;
+
+        }
+             footer{
+            background: #04bbd3;
+            padding: 7px;
+            text-align: center;
+            position: absolute;
+            width: stretch;
+            max-width: 95%;
+            bottom: 0;
+        }
+        table, th, td{
+            text-align: center;
+            border: 2px solid #000;
+            border-collapse: collapse;
+            padding: 5px 15px;
+        }
+          .drop-content{
+            display: none;
+        }
+        .drop-btn{
+            background: transparent;
+            color: #fff;
+            border: none
+        }
+        .drop{
+            display: inline-block;
+           
+        }
+        .drop-btn:hover{
+             border-bottom: 3px solid #d37904;
+             color: #d37904;
+            
+        }
+        .drop-content a{
+            display: block;
+           
+        }
+        .drop-content:hover{
+            background: #00ffdd;
+        }
+        .drop:hover .drop-content{
+            display: block;
+            width: 140px;
+            position: fixed;
+            
+        }
+        .hello h1{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+        }
+
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="student.html">Student</a></li>
+        <li>
+            <span class="drop"  class="active">
+                <button class="drop-btn">Herarchy</button>
+                <span class="drop-content">
+                      <a href="regdept.html">Register Department</a>
+                      <a href="vewdep.html">View Department</a>
+                      <a href="regcol.html">Register Collage</a>
+                      <a href="viewcol.html">View Collage</a>
+                </span>
+            </span>
+        </li>
+      <span class="regis" style="float: right;">
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" >Register</a></li>
+    </span>
+    </ul>
+   
+    <div class="hello">
+        <h1>HELLO EVERYONE</h1>
+    </div>
+
+        
+    <footer>
+        <p><span>&#169;</span> copy right Reserved, Woldia University</p>
+    </footer>
+    
+</body>
+</html>
